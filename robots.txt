@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /free/p7q4k2/
+Sitemap: https://onesolutionpuzzles.pages.dev/sitemap.xml
